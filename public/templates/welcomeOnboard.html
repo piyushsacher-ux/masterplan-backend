@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Project_Name</title>
+    <style>
+    
+        
+        body {
+            font-family: 'Poppins', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f7fa;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .email-container {
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+        
+        .email-header {
+            background: linear-gradient(135deg, #5a67d8, #3c366b);
+            padding: 30px 40px;
+            text-align: center;
+        }
+        
+        .logo {
+            max-width: 180px;
+            margin-bottom: 15px;
+        }
+        
+        .email-body {
+            padding: 40px 40px;
+            text-align: center;
+        }
+        
+        h1 {
+            color: #2d3748;
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        p {
+            color: #4a5568;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+        
+        .otp-container {
+            background-color: #f7fafc;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 30px auto;
+            max-width: 300px;
+            border: 1px solid #e2e8f0;
+        }
+        
+        .otp {
+            font-size: 32px;
+            letter-spacing: 6px;
+            font-weight: 700;
+            color: #4c51bf;
+            margin: 0;
+        }
+        
+        .note {
+            font-size: 14px;
+            color: #718096;
+            margin-top: 25px;
+        }
+        
+        .email-footer {
+            background-color: #f7fafc;
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+            color: #718096;
+            border-top: 1px solid #e2e8f0;
+        }
+        
+        .social-links {
+            margin-top: 15px;
+        }
+        
+        .social-link {
+            display: inline-block;
+            margin: 0 10px;
+            color: #5a67d8;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="email-header">
+            <h1 style="color: white; font-weight: bold; font-size: 36px; text-transform: uppercase; letter-spacing: 2px;">Project_Name</h1>
+        </div>
+        
+        <div class="email-body">
+            <p>Thank you for joining our community. We're excited to have you on board!</p>
+            <p>To complete your registration, please use the verification code below:</p>
+            
+            <div class="otp-container">
+                <div class="otp">{{otp}}</div>
+            </div>
+            
+            <p class="note">This verification code is valid for 10 minutes and can only be used once.</p>
+        </div>
+        
+        <div class="email-footer">
+            <p>&copy; 2025 Project_Name. All rights reserved.</p>
+            <p>If you didn't create an account with us, you can safely ignore this email.</p>
+            <div class="social-links">
+                <a href="#" class="social-link">Twitter</a>
+                <a href="#" class="social-link">Facebook</a>
+                <a href="#" class="social-link">Instagram</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
